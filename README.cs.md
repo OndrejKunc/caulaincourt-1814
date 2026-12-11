@@ -1,10 +1,24 @@
-# Co hlásil Caulaincourt Napoleonovi 25. února 1814
+# Částečné rozluštění šifrovaného dopisu Napoleonovi z roku 1814
 
-**Châtillon-sur-Seine, č. 131, Archives nationales, AF/IV/1676, 4/III, ff. 890–892. Čtvrté pracovní čtení z 11. prosince 2026.**
+Dne 25. února 1814 napsal Armand de Caulaincourt Napoleonovi z mírových jednání v Châtillon-sur-Seine. Dopis začíná francouzsky. Hned po zmínce, že lordi Cathcart a Aberdeen rozeslali pozvánky na večeři, přechází pisatel na stejném řádku do šifry. Následuje **465 číselných skupin** a pak už jen závěrečná formule a podpis.
 
-Z šifry vychází zpráva o tom, jak Caulaincourt zjišťoval pohyb spojeneckých vojsk. Delší pasáž spojuje cestu člověka z města do Langres s časem jeho příjezdu a odjezdu. O něco dál lze číst o pluku kyrysníků mířícím z Langres na Chaumont. **Přesné znění celého dopisu zůstává otevřené.** Nezjistil jsem zde nové podmínky míru.
+Ve francouzském Národním archivu je dopis uložený bez dobového rozluštění. Jean-Loko z jiných dopisů sestavil částečný klíč, s nímž šlo přečíst jednotlivá slova a slabiky. Projekt Cyphersolver zveřejnil přepisy i klíč a dopis vede jako nevyřešený. [Původní výzkum](https://cyphersolver.com/caulaincourt1814.html)
 
-[Rekonstrukce ve francouzštině a češtině](READING.md) · [Třetí průchod a důkazy](ROUND3.md) · [Srovnání s opavským telegramem](COMPARISON.md) · [Druhý průchod](PROOF.md) · [Všech 49 řádků](lines.md) · [Doklady a zkoušky](EVIDENCE.md) · [Původní zadání](BRIEF.md)
+## Jak vypadá přechod do šifry
+
+Francouzská věta končí slovy *« Demain et après Demain »* („zítra a pozítří“). První tři skupiny v přepisu A jsou `36 744 415`. Čtvrtá může být 164 nebo 264. O něco dál stojí šest čísel, na nichž se oba přepisy shodují. [Přepis A](inputs/n131_reading_A.txt) · [Přepis B](inputs/n131_reading_B.txt)
+
+```text
+996  200  30  1048  140  751
+```
+
+Navržené čtení je *dit n’avoir rien ouï*, tedy **„říká, že nic neslyšel“**. Jednotlivé části této odpovědi naznačil už starší klíč. Z okolních skupin vychází, že přicestoval rakouský kurýr z Dijonu a že mluvčím byl patrně postilion, jezdec doprovázející poštovní spřežení.
+
+## Co se podařilo přečíst
+
+Rekonstrukce spojuje několik částí vojenského hlášení. Místní muž podle ní dorazil předchozího dne v poledne do Langres a ráno odjel. Další pasáž popisuje pluk kyrysníků mířící z Langres na Chaumont. Ke konci dopisu se píše, že v Langres očekávali příjezd rakouského císaře.
+
+Langres se objevuje už v otevřeném úvodu. Ze šifry nově vychází směr pohybu konkrétního pluku a zpráva o očekávané návštěvě. U pluku záleží na volbě dvou sporných čísel. Mezery zůstávají na několika místech včetně šesti skupin na konci. [Rekonstrukce s vyznačením nejistých slov](READING.md) · [Doklady a alternativy](WITNESS.md) · [Všech 465 pozic](positions.tsv) · [Srovnání s opavským telegramem](COMPARISON.md)
 
 ## Co se změnilo
 

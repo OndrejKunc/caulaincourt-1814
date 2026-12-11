@@ -1,17 +1,33 @@
-# What did Caulaincourt tell Napoleon?
+# A partial decipherment of a coded letter to Napoleon, 1814
 
-**Châtillon-sur-Seine · 25 February 1814 · Dispatch 131 · Partial decipherment**
+On 25 February 1814, Armand de Caulaincourt wrote to Napoleon from the peace talks at Châtillon-sur-Seine. His letter begins in French. Midway through a line, the words stop. The next **465 groups of numbers** fill the body of the dispatch. French resumes for the closing and signature.
 
-An Austrian courier arrives. Someone questions the postilion, the rider who handled the post horses. His answer, as reconstructed from the cipher, is almost comically brief.
+The letter survives in the French National Archives without an accompanying decipherment. Jean-Loko used other letters with surviving decipherments to build a partial key. It yielded scattered words and syllables. Cyphersolver, the project that published the transcriptions and key, lists the letter as unsolved. [Original research and partial key](https://cyphersolver.com/caulaincourt1814.html)
 
-> … dit n’avoir rien ouï …  
-> … says he heard nothing …
+## What the letter looks like
 
-A second source appears to have been more useful. A local man reached Langres at noon the previous day and left again that morning. The report goes on to describe troop movements and the expectation that the Austrian emperor would come to Langres.
+**The last sentence in plain French** reads, “Les Lords Cathcart et Aberdeen ont envoyé des invitations pour Dîner chez eux Demain et après Demain.” Lords Cathcart and Aberdeen had sent invitations to dine at their homes the next day and the day after.
 
-This is a **proposed reading** of a diplomatic dispatch with 465 cipher groups. The postilion passage has the clearest short chain of evidence. The account of the local man requires more reconstruction. The report that the emperor was expected in Langres does not establish that he arrived.
+**The code starts on the same line.** Reading A gives `36 744 415` for the first three groups. The fourth is hard to read and may be 164 or 264. Later in the letter, the two transcriptions agree on all six numbers in this passage. [Transcription A](inputs/n131_reading_A.txt) · [Transcription B](inputs/n131_reading_B.txt)
 
-[Read the dispatch in French and English](DISPATCH.md) · [Test the evidence](WITNESS.md) · [All 465 positions](positions.tsv) · [Česky](README.cs.md)
+```text
+996  200  30  1048  140  751
+```
+
+**My reading of those six groups** is *dit n’avoir rien ouï*, or **“says he heard nothing.”** The earlier key already suggested pieces of the phrase. The words around it suggest who was speaking. An Austrian courier had arrived from Dijon, and the rider who handled the post horses apparently had little news to give.
+
+## What I could read in the coded report
+
+Using the published key, repeated sequences and other letters with known readings, I reconstructed passages about how Caulaincourt gathered news of troop movements during the peace talks. These are selected passages in English. Each row comes from a different part of the cipher.
+
+| Groups | Proposed reading in English | Evidence and limits |
+|---|---|---|
+| 114–149 | An Austrian courier arrived from Dijon. The rider says he heard nothing. | Six groups support the reply. The ending of the French word for the rider, *postillon*, can be recovered from other letters. The opening *po* is inferred. |
+| 151–183 | A local man reached Langres yesterday at noon and left this morning. | The groups for *hier à* (“yesterday at”) recur in another letter with a surviving decipherment. The rest of the itinerary depends on the surrounding words. |
+| 246–269 | A regiment of heavy cavalry was heading from Langres toward Chaumont. | The town names recur elsewhere. Two of the 24 groups require choosing between conflicting readings of the digits. |
+| 408–423 | People in Langres expected the Austrian emperor to visit. | Another coded letter helps identify the imperial title. The local National Guard commander later recalled that lodgings were being prepared for the Austrian and Russian emperors. Both stayed in Chaumont on that occasion. [His account](https://histo52.blogspot.com/2010/04/souvenirs-dun-notable-langrois-en-1814.html) |
+
+The letter identifies Langres in its plain French opening. The reconstruction adds the reported direction of a particular regiment and the expectation of an imperial visit. Gaps remain throughout, including six groups at the end. The French reconstruction marks uncertain words and supplied letters. [French reconstruction and English paraphrase](DISPATCH.md) · [Evidence and alternative readings](WITNESS.md) · [All 465 positions](positions.tsv) · [Česky](README.cs.md)
 
 ## Six numbers you can check
 
