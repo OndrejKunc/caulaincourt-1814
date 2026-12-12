@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This project has moved to [Deciphered History](https://github.com/OndrejKunc/deciphered-history/tree/main/caulaincourt-1814).** Follow the link for the latest results, source material and code. This copy remains available for earlier citations.
+
 # A partial decipherment of a coded letter to Napoleon, 1814
 
 On 25 February 1814, Armand de Caulaincourt wrote to Napoleon from the peace talks at Châtillon-sur-Seine. His letter begins in French. Midway through a line, the words stop. The next **465 groups of numbers** fill the body of the dispatch. French resumes for the closing and signature.
